@@ -1,0 +1,175 @@
+{
+  "profile": {
+    "name": "Kevin Leung",
+    "location": "Hong Kong",
+    "headline": "Private Banking · Investment Operations · Financial Analytics",
+    "email": "kevinlchwork@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/kevinleungch/",
+    "summary": "Private Banking and Investment Operations professional with experience in trade surveillance, structured investment products, transaction investigations and AML/KYC controls. Additional exposure to asset management research and financial market analysis, supported by practical skills in Excel, Power BI, SQL and Bloomberg.",
+    "animation": "assets/animations/office-cafe.gif",
+    "poster": "assets/animations/office-cafe-poster.png"
+  },
+  "experience": [
+    {
+      "name": "DBS Bank",
+      "title": "Sales Surveillance Officer – Private Banking",
+      "dates": "Dec 2025 – Dec 2026",
+      "icon": "bank",
+      "skills": [
+        "Trade Surveillance",
+        "Structured Products",
+        "Exception Investigation"
+      ],
+      "highlights": [
+        "Monitored 2,000+ monthly transactions involving Accumulator/Decumulator derivatives and Equity-Linked Notes (ELNs), identifying trade mismatches and potential compliance exceptions.",
+        "Investigated 50+ monthly trade discrepancies by comparing client instructions, execution records and transaction details; coordinated resolution with Relationship Managers, Trading and Operations.",
+        "Reviewed 20+ AI-assisted speech-to-text transcripts of recorded client conversations to verify investment instructions, product discussions and client acknowledgements against executed transactions, maintaining clear audit records."
+      ]
+    },
+    {
+      "name": "ELE Bank (formerly Airstar Bank Limited)",
+      "title": "Banking Operations Officer",
+      "dates": "Jun 2025 – Nov 2025",
+      "icon": "terminal",
+      "skills": [
+        "AML/KYC",
+        "UAT",
+        "Reconciliation"
+      ],
+      "highlights": [
+        "Tested transaction monitoring system enhancements and supported issue resolution, contributing to a 30% reduction in processing time.",
+        "Standardised AML/KYC procedures and documentation, improving audit readiness by 35%.",
+        "Reconciled financial records and consolidated regulatory reporting data for 2,000+ client profiles."
+      ]
+    },
+    {
+      "name": "Hong Kong Technology Venture Company Limited",
+      "title": "Quality Assurance Assistant – Service Quality",
+      "dates": "May 2024 – Dec 2024",
+      "icon": "warehouse",
+      "skills": [
+        "Salesforce",
+        "Operations",
+        "Data Analysis"
+      ],
+      "highlights": [
+        "Resolved 250+ weekly vendor enquiries through Salesforce, supporting supply-chain operations handling approximately 1.2M daily goods.",
+        "Standardised logistics SOPs and reporting workflows, reducing manual reporting volume by 35%.",
+        "Applied exploratory data analysis (EDA) to operational datasets, improving processing efficiency by 25%."
+      ]
+    },
+    {
+      "name": "BNP Paribas Asset Management",
+      "title": "Future Generation Programme – Apprentice",
+      "dates": "Oct 2022 – Apr 2023",
+      "icon": "portfolio",
+      "skills": [
+        "ESG Research",
+        "Bloomberg",
+        "Portfolio Analysis"
+      ],
+      "highlights": [
+        "Co-developed financial training materials covering investment and financial market topics.",
+        "Prepared 15+ presentations on ESG investment opportunities using Bloomberg Terminal and Morningstar data, covering approximately $5M in investments.",
+        "Identified potential portfolio opportunities valued at approximately $3M using Bloomberg data and financial analysis tools."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "D+A Strategies",
+      "title": "Analyst – Quantitative Trading Student Network",
+      "dates": "Apr 2025 – Present",
+      "icon": "chart",
+      "skills": [
+        "Backtesting",
+        "Time Series"
+      ],
+      "highlights": [
+        "Back-tested 10 years of XAU and RWA time-series data to examine market patterns and potential trading signals.",
+        "Analysed over 1 million time-series observations and presented concise findings to the network."
+      ]
+    },
+    {
+      "name": "AWS AI & ML Scholars",
+      "title": "AI/ML Nanodegree Participant",
+      "dates": "Apr 2026 – Dec 2026",
+      "icon": "ai",
+      "skills": [
+        "Machine Learning",
+        "Sentiment Analysis"
+      ],
+      "highlights": [
+        "Ranked in the top 4.5% of 100,000 global participants in the advanced programme.",
+        "Developed practical knowledge of machine-learning classification and sentiment analysis."
+      ]
+    },
+    {
+      "name": "Code in Place – Stanford University",
+      "title": "Community Builder",
+      "dates": "Apr 2025 – Jun 2025",
+      "icon": "school",
+      "skills": [
+        "Programming",
+        "Community"
+      ],
+      "highlights": [
+        "Facilitated 10+ weekly section meetings for 30+ participants, supporting collaborative programming discussions."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "name": "Lingnan University",
+      "title": "BBA, E-Business (Digital Business)",
+      "dates": "Sep 2020 – Apr 2024",
+      "icon": "school",
+      "skills": [
+        "Data Science",
+        "RDBMS",
+        "Strategic Management"
+      ],
+      "highlights": [
+        "Minor: Data Science, RDBMS and Strategic Management."
+      ]
+    },
+    {
+      "name": "The University of British Columbia",
+      "title": "Vancouver Summer Program – Mechanical Engineering",
+      "dates": "Jul 2022 – Aug 2022",
+      "icon": "school",
+      "skills": [],
+      "highlights": []
+    }
+  ],
+  "skills": {
+    "Banking & Investment": [
+      "Trade Surveillance",
+      "Transaction Monitoring",
+      "Structured Products",
+      "Derivatives",
+      "AML/KYC",
+      "UAT",
+      "Exception Investigation",
+      "Regulatory Reporting",
+      "Audit Documentation"
+    ],
+    "Data & Systems": [
+      "Excel (EDA, Solver)",
+      "Power BI",
+      "SQL",
+      "Python",
+      "Tableau",
+      "Bloomberg Terminal",
+      "Salesforce",
+      "Avaloq",
+      "KDB+/Q"
+    ],
+    "Certifications & Awards": [
+      "PMP®",
+      "AWS Certified AI Practitioner",
+      "AMD ROCm Certified Associate",
+      "WorldQuant Gold Medal"
+    ]
+  }
+}
